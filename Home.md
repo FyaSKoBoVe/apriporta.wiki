@@ -1,1 +1,3 @@
-Welcome to the apriporta wiki!
+# Welcome to the apriporta wiki!
+
+![](img/schema01.png)
