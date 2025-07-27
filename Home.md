@@ -1,5 +1,13 @@
 # Welcome to the apriporta wiki!
 
+## Creare Bot
+
+Per prima cosa cerchiamo il BotFather. Apriamo Telegram e scriviamone il nome nel campo di ricerca come fosse un nostro contatto.
+
+
+
+
+
 Qui sotto è riportato un esempio di schema del circuito da realizzare.
 
 ![Schema](https://github.com/FyaSKoBoVe/apriporta/blob/a64bf70a39b67c6aa40faca6429c27f0ee74fae4/img/schema01.png)
